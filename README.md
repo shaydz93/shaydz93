@@ -7,10 +7,10 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Tier 2 IT Support & Cybersecurity Specialist** based in Georgia, USA. I build production-grade security tools that combine AI-powered threat detection, network monitoring, and automated defense systems.
+I'm a **Tier 2 IT Support & Cybersecurity Specialist** based in Georgia, USA. I build security tools that combine AI-powered threat detection, network monitoring, and automated defense systems.
 
-- 🔭 Currently maintaining **Super Monitor v3** — Rust-powered network defense platform
-- 🛡️ Running enterprise-grade security stack: Suricata IDS, YARA malware scanning, threat intel feeds
+- 🔭 Working on **Super Monitor v3** — a Rust rewrite of my network defense platform
+- 🛡️ My security stack: Suricata IDS, YARA malware scanning, threat intel feeds
 - 🤖 Integrating local LLMs (Ollama/kimi-k2.5) for real-time threat analysis
 - 🌱 Deep into OSINT, digital forensics, and purple team operations
 - 💬 Ask me about: Rust, Python, network defense, threat intelligence, OSINT, Proxmox homelabs
@@ -21,31 +21,31 @@ I'm a **Tier 2 IT Support & Cybersecurity Specialist** based in Georgia, USA. I 
 ## 🛠️ Featured Projects
 
 ### 🚀 Super Monitor v3 (Rust Rewrite)
-The ultimate self-learning network defense and AI threat intelligence platform — completely rewritten in Rust for memory safety and performance.
+I'm rewriting my network defense and threat intelligence platform in Rust.
 
-**Security Hardened:**
+**Under the hood:**
 - ✅ Async/await architecture (Tokio + Axum)
 - ✅ Argon2 + JWT authentication
-- ✅ 20-30x faster startup, 5x less memory usage
-- ✅ All 9 Python vulnerabilities patched
+- ✅ Askama templating
+- ✅ Security hardening in progress
 
 **Features:**
 - 🤖 AI-powered anomaly detection with self-learning baselines
-- 📊 Real-time system monitoring (CPU, RAM, disk, network)
+- 📊 System monitoring (CPU, RAM, disk, network)
 - 🔍 Threat intelligence from CISA, KrebsOnSecurity, BleepingComputer
 - 🔔 Automated responses: firewall blocking, temperature shutdowns
-- 🌐 Interactive web dashboard with real-time charts
+- 🌐 Interactive web dashboard with charts
 
-**Tech Stack:** Rust, Tokio, Axum, Askama, SQLx  
+**Tech Stack:** Rust, Tokio, Axum, Askama  
 🔗 https://github.com/shaydz93/super-monitor-v3
 
 ---
 
 ### 🤖 AI Trading Bots
-Automated cryptocurrency trading systems with n8n workflow orchestration and technical analysis integration.
+Both n8n workflows use TAAPI RSI readings for TSLA and send them to OpenAI for trading decisions. Orders go to Alpaca for paper trading.
 
-- **cs4**: C#/.NET Core trading bot with TAAPI technical analysis
-- **q3**: Python-based bot with advanced risk management
+- **cs4**: I'm bringing this workflow back.
+- **q3**: Retired in favor of cs4.
 
 **Security Features:**
 - API keys stored in n8n encrypted credential vault
@@ -57,16 +57,16 @@ Automated cryptocurrency trading systems with n8n workflow orchestration and tec
 
 ---
 
-### 📱 ShaydZ-AVMo (iOS)
-Swift-based iOS application for personal security and monitoring.
+### 📱 ShaydZ-AVMo
+Virtual mobile infrastructure with an iOS client, a Node.js API gateway and a Python/Flask VM orchestrator. The Supabase project for the iOS client is offline. A local replacement is planned.
 
-**Tech Stack:** Swift, SwiftUI, Supabase  
+**Tech Stack:** Swift, SwiftUI, Node.js, Python, Flask, MongoDB, Docker  
 🔗 https://github.com/shaydz93/ShaydZ-AVMo
 
 ---
 
 ### 🧰 MigrationTool
-Python utility for automated system migrations and configuration transfers.
+Offline migration tool for Mac and Windows. It exports user data to removable media and restores it in stages with verification.
 
 🔗 https://github.com/shaydz93/MigrationTool
 
@@ -81,8 +81,8 @@ Python utility for automated system migrations and configuration transfers.
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white)
 
 **Security & Defense:**
-- **IDS/IPS:** Suricata with 235k+ daily updated threat IOCs
-- **Malware Scanning:** ClamAV + 1,538 YARA rules
+- **IDS/IPS:** Suricata with threat intelligence feeds
+- **Malware Scanning:** ClamAV + YARA rules
 - **Network Monitoring:** Full packet capture, real-time alerting
 - **OSINT Toolkit:** theHarvester, Sherlock, Recon-ng, Shodan CLI
 - **Forensics:** exiftool, binwalk, foremost, steghide
@@ -110,12 +110,12 @@ Python utility for automated system migrations and configuration transfers.
                    │
 ┌──────────────────▼──────────────────────────────┐
 │         Suricata IDS (Real-time)              │
-│   235k+ IOCs | Sub-10s alerting | Full mirror  │
+│   Threat IOCs | IDS alerts | Full mirror       │
 └──────────────────┬──────────────────────────────┘
                    │
 ┌──────────────────▼──────────────────────────────┐
 │      Active Malware Protection                  │
-│   ClamAV daemon + YARA rules (1,538 rules)    │
+│   ClamAV daemon + YARA rules                  │
 │   Real-time file monitoring on /home, /tmp      │
 └─────────────────────────────────────────────────┘
 ```
